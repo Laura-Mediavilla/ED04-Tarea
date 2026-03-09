@@ -3,7 +3,14 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
  */
 package tarea4;
-
+/**
+ * Clase principal del programa.
+ * Contiene el método main para probar algunas funciones de la clase Utilidades.
+ *
+ * @author Laura Mediavilla
+ * @version 1.0
+ * @since 2026
+ */
 public class Tarea4 {
 
     public static void main(String[] args) {
