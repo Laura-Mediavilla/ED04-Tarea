@@ -4,7 +4,7 @@
  */
 package tarea4;
 
-public class Pruebas {
+public class Utilidades {
 
     public static int diasEnMesArray(int mes, int anio) {
         int[] diasPorMes = {0, 31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31};
@@ -57,8 +57,8 @@ public class Pruebas {
         return Math.pow(num, 2.0);
     }
 
-    public static double hipotenusa(double c1, double catetoB) {
-        return Math.sqrt(alCuadrado(c1) + alCuadrado(catetoB));
+    public static double hipotenusa(double cateto1, double catetoB) {
+        return Math.sqrt(alCuadrado(cateto1) + alCuadrado(catetoB));
     }
 
     public static double catetoA(double hipotenusa, double catetoB) {
