@@ -103,11 +103,11 @@ public class Utilidades {
  * Calcula la hipotenusa de un triángulo rectángulo.
  * 
  * @param cateto1 longitud del primer cateto
- * @param catetoB longitud del segundo cateto
+ * @param cateto2 longitud del segundo cateto
  * @return longitud de la hipotenusa
  */
-    public static double hipotenusa(double cateto1, double catetoB) {
-        return Math.sqrt(alCuadrado(cateto1) + alCuadrado(catetoB));
+    public static double hipotenusa(double cateto1, double cateto2) {
+        return Math.sqrt(alCuadrado(cateto1) + alCuadrado(cateto2));
     }
 
 /**
@@ -115,11 +115,11 @@ public class Utilidades {
  * y el otro cateto.
  * 
  * @param hipotenusa longitud de la hipotenusa
- * @param catetoB longitud del otro cateto
+ * @param cateto longitud del otro cateto
  * @return longitud del cateto calculado
  */
-    public static double catetoA(double hipotenusa, double catetoB) {
-        return Math.sqrt(alCuadrado(hipotenusa) - alCuadrado(catetoB));
+    public static double catetoA(double hipotenusa, double cateto) {
+        return Math.sqrt(alCuadrado(hipotenusa) - alCuadrado(cateto));
     }
 
 /**
